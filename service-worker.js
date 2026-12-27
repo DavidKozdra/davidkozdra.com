@@ -1,11 +1,11 @@
-const CACHE_NAME = "pwa-cache-v9";
+const CACHE_NAME = "pwa-cache-v10";
 const PRECACHE_URLS = [
   "/assets/css/desktop-shell.min.css",
   "/assets/js/desktop.min.js",
   "/",
   "/index.html",
   "/manifest.json",
-  "/assets/css/DE_styles.min.css?v=1.5",
+  "/assets/css/DE_styles.min.css?v=1.6",
   "/assets/css/modern.min.css?v=1.18",
   "/assets/css/retro.min.css?v=1.6",
   "/assets/js/Games.min.js?v=1.1",

@@ -51,6 +51,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+a {
+  color: var(--accent);
+}
+
 .wrap {
   max-width: var(--maxw);
   margin: 0 auto;

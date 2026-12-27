@@ -61,7 +61,7 @@
       }
 
       .project-content a {
-        color: #007bff;
+        color: #0062cc;
         text-decoration: none;
         font-weight: 500;
         margin-right: 15px;
@@ -69,7 +69,7 @@
       }
 
       .project-content a:hover {
-        color: #0056b3;
+        color: #004a99;
         text-decoration: underline;
       }
 
@@ -86,15 +86,15 @@
       }
 
       .tag-personal {
-        background-color: #28a745;
+        background-color: #1e7e34;
       }
 
       .tag-work {
-        background-color: #007bff;
+        background-color: #0062cc;
       }
 
       .tag-academic {
-        background-color: #fd7e14;
+        background-color: #b45309;
       }
 
       .tag-other {
@@ -138,7 +138,7 @@
       #filter-summary {
         margin: 0;
         font-size: 13px;
-        color: #6c757d;
+        color: #5c636a;
       }
 
       #filters {
@@ -150,7 +150,8 @@
         transition:
           max-height 0.3s ease,
           padding 0.3s ease,
-          opacity 0.3s ease;
+          opacity 0.3s ease,
+          visibility 0.3s;
       }
 
       #filters.expanded {
@@ -161,6 +162,7 @@
 
       #filters.collapsed {
         max-height: 0;
+        visibility: hidden;
         padding: 0 24px;
         opacity: 0;
       }
@@ -177,13 +179,13 @@
 
       #search-input:focus {
         outline: none;
-        border-color: #007bff;
+        border-color: #0062cc;
         background: #ffffff;
-        box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+        box-shadow: 0 0 0 3px rgba(0, 98, 204, 0.1);
       }
 
       #search-input::placeholder {
-        color: #6c757d;
+        color: #5c636a;
       }
 
       #filters input[type="date"] {
@@ -200,7 +202,7 @@
 
       #filters input[type="date"]:focus {
         outline: none;
-        border-color: #007bff;
+        border-color: #0062cc;
         background: #ffffff;
       }
 
@@ -250,10 +252,10 @@
       }
 
       .filter-pill.active {
-        background: #007bff;
-        border-color: #0056b3;
+        background: #0062cc;
+        border-color: #004a99;
         color: #ffffff;
-        box-shadow: 0 2px 8px rgba(0, 123, 255, 0.2);
+        box-shadow: 0 2px 8px rgba(0, 98, 204, 0.2);
       }
 
       .filter-pill .remove-btn {
@@ -285,8 +287,8 @@
       }
 
       #active-filters .filter-pill {
-        background: #007bff;
-        border-color: #0056b3;
+        background: #0062cc;
+        border-color: #004a99;
         color: #ffffff;
       }
 
@@ -301,7 +303,7 @@
         font-weight: 600;
         cursor: pointer;
         transition: transform 0.3s ease;
-        color: #6c757d;
+        color: #5c636a;
         padding: 10px 14px;
       }
 
@@ -345,7 +347,7 @@
       }
 
       #count-label {
-        color: #007bff;
+        color: #0062cc;
         font-weight: 600;
       }
 
@@ -453,37 +455,35 @@
         display: block;
       }
     
-.project-intro {
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Keeps the footer below the fold while the project list is rendered. */
+#projects-container {
+  min-height: 100vh;
+}
+
+.project-footer {
   max-width: 1160px;
-  margin: 28px auto;
-  padding: 0 20px;
+  margin: 40px auto 0;
+  padding: 20px;
+  border-top: 1px solid #d1d5db;
+  font-size: 14px;
   line-height: 1.65;
+  color: #495057;
 }
 
-.project-intro h1 {
-  font-size: clamp(1.6rem, 4vw, 2.25rem);
-  margin: 0 0 12px;
+.project-footer p {
+  margin: 0 0 8px;
 }
 
-.project-intro a {
+.project-footer a {
   color: #075985;
 }
-
-.project-guide {
-  margin-top: 20px;
-  padding: 14px 18px;
-  border: 1px solid #d1d5db;
-  border-radius: 10px;
-  background: #fff;
-}
-
-.project-guide summary {
-  cursor: pointer;
-  font-weight: 600;
-}
-
-.project-guide h2 {
-  font-size: 1.15rem;
-  margin-top: 20px;
-}
-

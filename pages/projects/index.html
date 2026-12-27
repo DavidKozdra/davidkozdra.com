@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap"
+      href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=optional"
       rel="stylesheet"
       media="print"
       onload="this.media = 'all'"
@@ -20,60 +20,7 @@
   </head>
 
   <body>
-    <header class="project-intro">
-      <h1>Explore My Software Projects</h1>
-      <p>
-        I build web applications, APIs, developer tools, and browser games.
-        This collection brings together professional work, open-source tools,
-        and personal experiments. Use the filters below to explore by technology,
-        project type, or date, or start with the case studies for the problem,
-        implementation, and outcome behind each project.
-      </p>
-      <nav aria-label="Portfolio">
-        <a href="/">Home</a> · <a href="/work/">Case studies</a> ·
-        <a href="/resume/">Resume</a> · <a href="/pages/about/">Experience</a>
-      </nav>
-      <details class="project-guide">
-        <summary>Read the project guide</summary>
-        <h2>Web applications and AI systems</h2>
-        <p>
-          <a href="/work/redchat/">RedChat</a> is an AI SEC-filing summarizer.
-          Its case study explains document preparation, retrieval, and delivery
-          across web and mobile clients. The
-          <a href="/work/stock-portal/">stock portal</a> combines Python data
-          aggregation with market information and structured filing views.
-          <a href="/work/promo-app/">Promo</a> covers a Node.js and MongoDB
-          backend supporting a mobile app, including chat, email workflows,
-          and data exports. These pages explain my contribution and the
-          constraints behind the implementation.
-        </p>
-        <h2>Developer tools and browser experiences</h2>
-        <p>
-          <a href="/work/gitpulse/">GitPulse</a> is a Chrome extension that
-          makes GitHub repository activity easier to assess. Its
-          <a href="/gitPulsePrivacyPolicy.html">privacy policy</a> describes
-          how the extension handles data. DK OS, the
-          <a href="/">desktop-style portfolio</a>, collects tools and games
-          inside movable windows. The
-          <a href="/cards/brithday/">Dinos and Drinks invitation</a> explores
-          an animated greeting card, an RSVP form, and themed browser games.
-          Each experiment uses interface design and interaction to make a
-          practical task or a small game more enjoyable.
-        </p>
-        <h2>How to use the explorer</h2>
-        <p>
-          Search by project name or description, select technology and type
-          filters, and narrow the date range to find related work. Reset Filters
-          restores the full collection. Combine technology and type filters
-          to narrow the results; the active-filter summary shows your current
-          choices. Demo links open available applications,
-          while GitHub links lead to their source repositories. For a broader
-          view of my background, read my <a href="/resume/">resume</a> and
-          <a href="/ai-evals/">LLM evaluation work</a>. The case studies and this
-          guide are available even when JavaScript is disabled.
-        </p>
-      </details>
-    </header>
+    <h1 class="visually-hidden">Explore My Software Projects</h1>
     <div id="filters-container">
       <div id="filters-controls">
         <div class="filters-toolbar">
@@ -99,9 +46,15 @@
         </button>
       </div>
       <div id="filters" class="expanded">
+        <script>
+          // Collapse before first paint on phones so the page doesn't jump.
+          if (window.matchMedia("(max-width: 768px)").matches)
+            document.getElementById("filters").className = "collapsed";
+        </script>
         <input
           type="text"
           id="search-input"
+          aria-label="Search projects"
           placeholder="🔍 Search projects..."
         />
         <div id="active-filters"></div>
@@ -119,13 +72,33 @@
         </div>
         <div class="filter-section" id="date-filter">
           <strong>Date Range:</strong>
-          From: <input type="date" id="date-from" /> To:
+          <label for="date-from">From:</label>
+          <input type="date" id="date-from" />
+          <label for="date-to">To:</label>
           <input type="date" id="date-to" />
         </div>
       </div>
     </div>
 
-    <div id="projects-container" class="project-container"></div>
+    <main id="projects-container" class="project-container"></main>
+
+    <footer class="project-footer">
+      <p>
+        Web apps, APIs, developer tools, and browser games: professional work,
+        open source, and personal experiments. Case studies cover
+        <a href="/work/redchat/">RedChat</a> (AI SEC-filing summaries), the
+        <a href="/work/stock-portal/">stock portal</a>,
+        <a href="/work/promo-app/">Promo</a> (mobile app backend), and
+        <a href="/work/gitpulse/">GitPulse</a> (Chrome extension,
+        <a href="/gitPulsePrivacyPolicy.html">privacy policy</a>). For fun, try
+        the <a href="/cards/brithday/">Dinos and Drinks invitation</a>.
+      </p>
+      <nav aria-label="Portfolio">
+        <a href="/">Home</a> · <a href="/work/">Case studies</a> ·
+        <a href="/resume/">Resume</a> · <a href="/pages/about/">Experience</a> ·
+        <a href="/ai-evals/">LLM evaluation</a>
+      </nav>
+    </footer>
 
     <script src="/assets/js/project-explorer.min.js"></script>
   </body>

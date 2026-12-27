@@ -52,7 +52,7 @@ function openPage(evt, pageName) {
 }, 10000);
   setTimeout(function() {
     //console.log(document.getElementsByClassName("typewriter")[0].style.border);
-    document.getElementsByClassName("typewriter")[0].style.border = "none";
+    document.getElementsByClassName("typewriter")[0].style.borderColor = "transparent";
     //console.log(document.getElementsByClassName("typewriter")[0].style.border);
   }, 1000);
 

@@ -997,12 +997,12 @@
           <div class="skills-container">
             <div class="skill-icon" data-start="2022-02-01">
               <div class="icon">
-                <img
+                <img loading="lazy"
                   class="front"
                   src="/assets/images/projects/react.svg"
                   alt="React logo"
                 />
-                <img
+                <img loading="lazy"
                   class="back"
                   src="/assets/images/projects/react.svg"
                   alt="React logo"
@@ -1013,14 +1013,14 @@
 
             <div class="skill-icon" data-start="2020-09-01">
               <div class="icon">
-                <img
+                <img loading="lazy"
                   class="front"
                   src="/assets/images/projects/mysql-small.webp"
                   alt="SQL logo"
                   width="80"
                   height="53"
                 />
-                <img
+                <img loading="lazy"
                   class="back"
                   src="/assets/images/projects/mysql-small.webp"
                   alt="SQL logo"
@@ -1033,12 +1033,12 @@
 
             <div class="skill-icon" data-start="2022-02-01">
               <div class="icon">
-                <img
+                <img loading="lazy"
                   class="front"
                   src="/assets/images/projects/python.svg"
                   alt="Python logo"
                 />
-                <img
+                <img loading="lazy"
                   class="back"
                   src="/assets/images/projects/python.svg"
                   alt="Python logo"
@@ -1049,12 +1049,12 @@
 
             <div class="skill-icon" data-start="2021-01-01">
               <div class="icon">
-                <img
+                <img loading="lazy"
                   class="front"
                   src="/assets/images/projects/nodejs.svg"
                   alt="Node.js logo"
                 />
-                <img
+                <img loading="lazy"
                   class="back"
                   src="/assets/images/projects/nodejs.svg"
                   alt="Node.js logo"
@@ -1065,12 +1065,12 @@
 
             <div class="skill-icon" data-start="2022-06-01">
               <div class="icon">
-                <img
+                <img loading="lazy"
                   class="front"
                   src="/assets/images/projects/mongodb.svg"
                   alt="MongoDB logo"
                 />
-                <img
+                <img loading="lazy"
                   class="back"
                   src="/assets/images/projects/mongodb.svg"
                   alt="MongoDB logo"
@@ -2058,7 +2058,7 @@
           .map(
             (r, i) => `
         <article class="testimonial-slide ${i === 0 ? "active" : ""}" data-index="${i}">
-          <img src="${r.logo}" alt="${r.name} logo">
+          <img loading="lazy" src="${r.logo}" alt="${r.name} logo">
           <blockquote>${r.testimonial}</blockquote>
           <strong>— ${r.name}</strong>
         </article>

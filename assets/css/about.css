@@ -115,14 +115,14 @@
 
       .project a {
         text-decoration: none;
-        color: #007bff;
+        color: #0062cc;
         font-weight: bold;
         margin: 0 10px;
       }
 
       .project a:hover {
         text-decoration: underline;
-        color: #007bff;
+        color: #0062cc;
         font-weight: bold;
         margin: 0 10px;
       }
@@ -192,7 +192,7 @@
         margin-top: auto;
         display: inline-block;
         padding: 8px 18px;
-        background: #3498db;
+        background: #1f6fa8;
         color: #fff;
         border-radius: 6px;
         text-decoration: none;
@@ -201,7 +201,7 @@
         transition: background 0.2s;
       }
       .cert-card .cert-link:hover {
-        background: #217dbb;
+        background: #185a8a;
       }
 
       /* Responsive Styles */

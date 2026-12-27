@@ -36,29 +36,27 @@
     <link rel="canonical" href="https://davidkozdra.com/" />
 
     <title>David Kozdra — Full-Stack Software Developer</title>
+    <!-- Blocking on purpose: loading these late made the loader jump (CLS). -->
     <link
       rel="stylesheet"
-      href="assets/css/DE_styles.min.css?v=1.5"
+      href="/assets/css/DE_styles.min.css?v=1.6"
       id="default"
-      media="print"
-      onload="this.media = 'all'"
     />
-    <noscript>
-      <link rel="stylesheet" href="assets/css/DE_styles.min.css?v=1.5" />
-    </noscript>
 
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      href="/assets/images/projects/rainbow-ipad-2.webp"
+      fetchpriority="high"
+    />
     <link rel="manifest" href="/manifest.json" />
     <link
       rel="stylesheet"
       id="modern-theme"
       class="theme"
-      href="assets/css/modern.min.css?v=1.18"
-      media="print"
-      onload="this.media = 'all'"
+      href="/assets/css/modern.min.css?v=1.18"
     />
-    <noscript>
-      <link rel="stylesheet" href="assets/css/modern.min.css?v=1.18" />
-    </noscript>
     <link
       rel="stylesheet"
       id="retro-theme"
@@ -133,7 +131,6 @@
 
     <script src="assets/js/index.min.js?v=1.1" defer></script>
     <link rel="stylesheet" href="/assets/css/desktop-shell.min.css" />
-    <script src="/assets/js/apps.min.js"></script>
   </head>
 
   <body>
@@ -402,7 +399,7 @@
           <div
             class="desktop-icon"
             role="button"
-            aria-label="Paint application"
+            aria-label="Draw application"
             onclick="selectIcon(event)"
             ondblclick="desktopIconRouter(event, 'draw')"
             onkeypress="
@@ -586,6 +583,7 @@
       </footer>
     </div>
 
+    <script src="/assets/js/apps.min.js"></script>
     <script src="/assets/js/desktop.min.js"></script>
   </body>
 </html>

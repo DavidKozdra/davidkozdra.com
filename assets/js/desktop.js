@@ -1804,6 +1804,7 @@
 
       function createWindowHeaderImage(src) {
         const headerImage = document.createElement("img");
+        headerImage.alt = "";
         headerImage.classList.add("window-icon");
         headerImage.src = src || "/assets/images/brand/favicon.webp";
         headerImage.onerror = function () {
@@ -2073,6 +2074,7 @@
         };
         let faviconUrl = app.favicon || getFaviconUrl(app.url);
         let iconEl = document.createElement("img");
+        iconEl.fetchPriority = "low";
         iconEl.src = faviconUrl;
         iconEl.alt = "";
         iconEl.setAttribute("role", "presentation");

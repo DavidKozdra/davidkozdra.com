@@ -512,6 +512,7 @@ button {
 
 
 #task-bar-icon{
+    object-fit: contain;
     width: 3vw;
     height: 3vh;
     margin: 5px;
@@ -732,8 +733,8 @@ button {
   
   /* The typing effect */
   @keyframes typing {
-    from { width: 0% }
-    to { width: 50% }
+    from { clip-path: inset(0 100% 0 0); }
+    to { clip-path: inset(0); }
   }
   
   .embed-responsive {

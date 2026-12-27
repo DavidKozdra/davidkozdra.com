@@ -6,16 +6,10 @@
     <meta name="description" content="404 Error - Page not found" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://http.cat;"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;"
     />
+    <link rel="icon" type="image/x-icon" href="/assets/images/brand/favicon.ico" />
     <title>404 Not Found | David Kozdra</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400&display=swap"
-      rel="stylesheet"
-    />
 
     <style>
       :root {
@@ -31,7 +25,7 @@
         padding: 0;
         background-color: var(--bg-color);
         color: var(--text-color);
-        font-family: "Roboto", sans-serif;
+        font-family: Roboto, system-ui, sans-serif;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -197,7 +191,9 @@
 
       <section class="cat-wrapper">
         <img
-          src="/assets/images/cat.jpg"
+          src="/assets/images/cat.webp"
+          width="800"
+          height="1063"
           alt="A cat expressing confusion over a 404 page error."
           class="cat"
           fetchpriority="high"
