@@ -1,6 +1,7 @@
 const CACHE_NAME = "pwa-cache-v10";
 const PRECACHE_URLS = [
   "/assets/css/desktop-shell.min.css",
+  "/assets/css/icons.min.css",
   "/assets/js/desktop.min.js",
   "/",
   "/index.html",
